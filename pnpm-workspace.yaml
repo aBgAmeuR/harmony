@@ -62,7 +62,7 @@ catalogs:
   lint:
     oxfmt: ^0.77.0
     oxlint: 1.94.0
-    oxlint-tsgolint: 7.0.2008
+    oxlint-tsgolint: 7.0.2009
 
   test:
     "@testing-library/dom": ^10.4.2
