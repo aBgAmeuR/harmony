@@ -298,8 +298,8 @@ catalogs:
       specifier: ^10.0.2
       version: 10.0.2
     react-resizable-panels:
-      specifier: ^4.24.2
-      version: 4.24.2
+      specifier: ^4.26.0
+      version: 4.26.0
     shadcn:
       specifier: ^4.23.0
       version: 4.23.0
@@ -531,7 +531,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-resizable-panels:
         specifier: catalog:ui
-        version: 4.24.2(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 4.26.0(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       shadcn:
         specifier: catalog:ui
         version: 4.23.0(supports-color@8.1.1)
@@ -3780,8 +3780,8 @@ packages:
     resolution: {integrity: sha512-jCvmsr+1IUSMUyzOkRcvnVbX3ZYC6g9TDrDbFuFmRDq7PD4yaGbLKNQL6k2jnArV8hjYxh7hVhAZB6s9HDGpZA==}
     engines: {node: '>=0.10.0'}
 
-  react-resizable-panels@4.24.2:
-    resolution: {integrity: sha512-d40rE8sXP0OJlpEz8JABCYdezyx+xA9FaIEwxDs9EITycDgDKQ1N4yZGsdrj+nvCuagp7bgLv2bpgSa8dWx92w==}
+  react-resizable-panels@4.26.0:
+    resolution: {integrity: sha512-kbXaUiHisafIz2KStQK7ZxcVA9h6si/8H/tiYfxJcMFcwgTt4YpuysXWR8/xY3qMgmviOy60rmxnVWLemyXFIg==}
     peerDependencies:
       '@types/react': ^18.2.6 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -7672,7 +7672,7 @@ snapshots:
   react-refresh@0.14.2:
     optional: true
 
-  react-resizable-panels@4.24.2(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-resizable-panels@4.26.0(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
