@@ -40,7 +40,7 @@ RUN HARMONY_VERSION="$HARMONY_VERSION" cargo build --release --locked --bin serv
  && cp target/release/server /out/server
 
 # --- Web: static SPA
-FROM docker.io/library/node:24.13.1-slim@sha256:a81a03dd965b4052269a57fac857004022b522a4bf06e7a739e25e18bce45af2 AS web-builder
+FROM docker.io/library/node:26.15.1-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS web-builder
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 RUN corepack enable
 WORKDIR /app
