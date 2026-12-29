@@ -2,7 +2,7 @@
 # Build context: the repository root (docker build -f docker/Dockerfile .).
 
 # --- Rust toolchain with cargo-chef
-FROM docker.io/lukemathwalker/cargo-chef:0.1.78-rust-1.100.0-bookworm@sha256:9573268a2a874efc1c755a0094a50c25988b2c6a0b7a520ddb7fd08d868d1c43 AS chef
+FROM docker.io/lukemathwalker/cargo-chef:0.1.79-rust-1.100.1-bookworm@sha256:6d9504e5ce87e572bfd4f624899d3179c00206b2e7b02d9e03c332c6a17d384b AS chef
 WORKDIR /app
 
 # --- Prebuilt libduckdb matching the libduckdb-sys version in Cargo.lock
